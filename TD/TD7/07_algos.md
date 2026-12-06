@@ -212,3 +212,44 @@ Voici la sortie de l'algorithme pour la grille de la question 1 :
 21 & 22 & 23 & 24 & 25
 \end{matrix}
 \]
+
+### Chiffrement de Caesar
+
+Le chiffrement de César est une méthode de chiffrement qui consiste à remplacer chaque lettre d'un message par une autre lettre située à une distance fixe dans l'alphabet. On considère un décalage circulaire de `k` positions. Par exemple, pour `k = 3` :
+
+- A devient D.
+- B devient E.
+- C devient F.
+- ...
+- X devient A.
+- Y devient B.
+- Z devient C.
+
+
+    a) Écrire un programme Python qui :
+
+    - demande à l'utilisateur de saisir un message ;
+    - demande un entier `k` représentant le décalage ;
+    - chiffre le message en décalant chaque lettre de `k` positions vers la droite ;
+    - conserve les espaces et les caractères spéciaux sans modification ;
+    - affiche le message chiffré.
+
+
+
+    b) Écrire un programme Python qui :
+
+    - demande à l'utilisateur de saisir un message chiffré ;
+    - demande la clé de chiffrement `k` ;
+    - déchiffre le message en décalant chaque lettre de `k` positions vers la gauche ;
+    - affiche le message original.
+
+    c) Tester les deux programmes avec les données suivantes :
+
+    - Message : `INFORMATIQUE ET ALGORITHMIQUE`
+    - Clé : `3`
+
+    Vérifier que le déchiffrement du message chiffré permet de retrouver le message initial.
+
+    d) Modifier le programme de chiffrement pour qu'il puisse traiter aussi bien les lettres majuscules que les lettres minuscules, sans modifier les espaces, les chiffres et les caractères spéciaux.
+
+    e) Écrire un programme Python qui teste automatiquement les 26 clés possibles (de 0 à 25) et affiche les 26 messages obtenus afin de retrouver le message original sans connaître la clé.
