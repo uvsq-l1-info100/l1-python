@@ -203,17 +203,16 @@ Donner le pseudo-code d'un algorithme qui prend en entrée une grille \(5 \times
 
 Voici la sortie de l'algorithme pour la grille de la question 1 :
 
-\[
-\begin{matrix}
-2 & 3 & 4 & 5 & 1 \\
-8 & 9 & 10 & 6 & 7 \\
-14 & 15 & 11 & 12 & 13 \\
-20 & 16 & 17 & 18 & 19 \\
-21 & 22 & 23 & 24 & 25
-\end{matrix}
-\]
+| 2  | 3  | 4  | 5  | 1  |
+|----|----|----|----|----|
+| 8  | 9  | 10 | 6  | 7  |
+| 14 | 15 | 11 | 12 | 13 |
+| 20 | 16 | 17 | 18 | 19 |
+| 21 | 22 | 23 | 24 | 25 |
 
-### Chiffrement de Caesar
+
+
+### 6. Chiffrement de Caesar
 
 Le chiffrement de César est une méthode de chiffrement qui consiste à remplacer chaque lettre d'un message par une autre lettre située à une distance fixe dans l'alphabet. On considère un décalage circulaire de `k` positions. Par exemple, pour `k = 3` :
 
