@@ -75,7 +75,7 @@ print("Les mots communs sont :", listeMotsCommuns)
       1 2 2 2
       ```
 
-4.   On empile les lettres du mot `FACILE` dans cet ordre (la première lettre empilée est le `F`, la dernière est le `E`) dans une pile. 
+4.  On empile les lettres du mot `FACILE` dans cet ordre (la première lettre empilée est le `F`, la dernière est le `E`) dans une pile. 
 Parmi les mots suivants, lequel ne peut-on pas obtenir en dépilant les lettres, sachant que les opérations d'empilement et de dépilement peuvent être alternées librement ?
 
 * `EFCALI`

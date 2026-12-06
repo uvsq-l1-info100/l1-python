@@ -174,3 +174,41 @@ one  : 2
 three : 2
 two : 3
 ```
+
+### 5. Encore des listes imbriquées 
+
+#### 1. Construction d'une matrice 5 × 5
+
+Donner le pseudo-code d'un algorithme qui construit une grille \(5 \times 5\) contenant tous les nombres de 1 à 25 dans cet ordre :
+
+\[
+\begin{matrix}
+1 & 2 & 3 & 4 & 5 \\
+6 & 7 & 8 & 9 & 10 \\
+11 & 12 & 13 & 14 & 15 \\
+16 & 17 & 18 & 19 & 20 \\
+21 & 22 & 23 & 24 & 25
+\end{matrix}
+\]
+
+#### 2. Décalage circulaire des lignes d'une grille
+
+Donner le pseudo-code d'un algorithme qui prend en entrée une grille \(5 \times 5\) et construit une nouvelle grille dans laquelle :
+
+- La première ligne est décalée d'un cran vers la droite, de manière circulaire.
+- La deuxième ligne est décalée de deux crans vers la droite, de manière circulaire.
+- La troisième ligne est décalée de trois crans vers la droite, de manière circulaire.
+- La quatrième ligne est décalée de quatre crans vers la droite, de manière circulaire.
+- La dernière ligne reste inchangée.
+
+Voici la sortie de l'algorithme pour la grille de la question 1 :
+
+\[
+\begin{matrix}
+2 & 3 & 4 & 5 & 1 \\
+8 & 9 & 10 & 6 & 7 \\
+14 & 15 & 11 & 12 & 13 \\
+20 & 16 & 17 & 18 & 19 \\
+21 & 22 & 23 & 24 & 25
+\end{matrix}
+\]
