@@ -181,15 +181,15 @@ two : 3
 
 Donner le pseudo-code d'un algorithme qui construit une grille \(5 \times 5\) contenant tous les nombres de 1 à 25 dans cet ordre :
 
-\[
-\begin{matrix}
-1 & 2 & 3 & 4 & 5 \\
-6 & 7 & 8 & 9 & 10 \\
-11 & 12 & 13 & 14 & 15 \\
-16 & 17 & 18 & 19 & 20 \\
-21 & 22 & 23 & 24 & 25
-\end{matrix}
-\]
+
+| 1  | 2  | 3  | 4  | 5  |
+|----|----|----|----|----|
+| 6  | 7  | 8  | 9  | 10 |
+| 11 | 12 | 13 | 14 | 15 |
+| 16 | 17 | 18 | 19 | 20 |
+| 21 | 22 | 23 | 24 | 25 |
+
+
 
 #### 2. Décalage circulaire des lignes d'une grille
 
